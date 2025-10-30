@@ -1,6 +1,5 @@
 import Footer from './Footer';
 import Header from './Header';
-// import Footer from "./Footer/Footer";
 import { Outlet } from "react-router";
 
 const Portfolio = () =>{

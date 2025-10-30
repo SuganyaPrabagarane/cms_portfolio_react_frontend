@@ -51,11 +51,10 @@ const Header = ({ logo }) => {
             {logo}
           </Typography>
 
-          {/* Navigation Buttons (No Stack) */}
           <Box
             sx={{
               display: "flex",
-              gap: 3, // same as Stack spacing={3}
+              gap: 3, 
             }}
           >
             {pages.map((page) => (

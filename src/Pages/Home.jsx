@@ -32,9 +32,8 @@ const Home = () => {
         <Box
           sx={{
             width: "100vw",
-            height: "100vh", // full viewport height
+            height: "100vh", 
             backgroundImage: `url(${fullImageUrl})`,
-            // filter: "brightness(0.6)",
             backgroundSize: "cover",
             backgroundPosition: "center",
             display: "flex",
@@ -46,7 +45,7 @@ const Home = () => {
           }}
         >
 
-          {/* Text content */}
+         
           <Box sx={{ position: "relative", zIndex: 2, px: 2 }}>
             <Typography variant="h2" gutterBottom sx={{ fontWeight: "bold" }}>
               {Banner?.Title}

@@ -10,24 +10,24 @@ import {
 } from "@mui/material";
 
 function Contact() {
-  // API base URL from your Vite environment variable
+ 
   const API_URL = import.meta.env.VITE_API_URL || "http://localhost:1337";
 
-  // Form state
+
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     message: "",
   });
 
-  // Status feedback state
+
   const [status, setStatus] = useState({
     loading: false,
     message: "",
     error: false,
   });
 
-  // Handle field changes
+
   const handleChange = (e) => {
     setFormData({
       ...formData,
@@ -35,13 +35,13 @@ function Contact() {
     });
   };
 
-  // Submit handler
+ 
   const handleSubmit = async (e) => {
     e.preventDefault();
     setStatus({ loading: true, message: "Sending...", error: false });
 
     try {
-      // Send POST request to Strapi (use correct field casing)
+     
       const res = await axios.post(`${API_URL}/api/contacts`, {
         data: {
           Name: formData.name,
@@ -58,7 +58,7 @@ function Contact() {
         error: false,
       });
 
-      // Clear form
+    
       setFormData({ name: "", email: "", message: "" });
     } catch (error) {
       console.error("Strapi error:", error.response?.data || error.message);

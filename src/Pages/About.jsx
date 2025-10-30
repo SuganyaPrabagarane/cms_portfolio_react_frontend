@@ -67,8 +67,7 @@ const About = () => {
               </Button>
 
     </Box>
-  
-    {/* Right side - Image */}
+
     <Box
       sx={{
         flex: 1,
@@ -84,8 +83,8 @@ const About = () => {
           src={fullImageUrl}
           alt={aboutContent?.About_image?.alternativeText || "About Image"}
           sx={{
-            width: "100%",       // Fill right side fully
-            height: "50vh",      // Maintain aspect ratio
+            width: "100%",       
+            height: "50vh",      
             borderRadius: 2,
             boxShadow: 4,
             objectFit: "cover",

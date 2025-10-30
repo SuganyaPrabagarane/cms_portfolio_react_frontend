@@ -8,7 +8,7 @@ const Footer = ({ year }) => {
       sx={{
         backgroundColor: "#1976d2",
         color: "white",
-        py: 2, // padding top & bottom
+        py: 2, 
         textAlign: "center",
         mt: "auto",
         width: "100%",

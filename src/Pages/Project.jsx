@@ -84,7 +84,7 @@ const Project = () => {
               </CardContent>
             </CardActionArea>
 
-            {/* Optional link button */}
+           
             {proj.Link && (
               <Button
                 size="medium"
